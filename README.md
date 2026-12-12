@@ -14,5 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-[![GitHub Streak](https://demolab.com)](https://git.io)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=BJ-DEVS&theme=dark)](https://git.io/streak-stats)
+
 
